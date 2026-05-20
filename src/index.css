@@ -48,6 +48,23 @@
   #social .button-icon {
     filter: invert(1) brightness(2);
   }
+
+  .team-library-section {
+    background: #1a1b21;
+  }
+
+  .team-library-heading {
+    color: #f3f4f6;
+  }
+
+  .team-library-description {
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  .team-library-inline-icon path {
+    fill: #f3f4f6;
+    stroke: #f3f4f6;
+  }
 }
 
 #root {
